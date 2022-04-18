@@ -8,7 +8,7 @@ Abrir Git Bash y meter un proyecto bajo el control de git.
 $ cd Adexus/javacurso.    (este es el working Directory)
 
 ## Hacer Git dentro del directorio de trabajo.  
-(1) $ git init. (el directorio pasa al controlo de Git). 
+(1) $ git init [enter]. (el directorio pasa al controlo de Git). 
   
 Git Status para ver los files que no se han agregado con add ni commit). 
  
@@ -16,18 +16,18 @@ $ git status.
 
 ## Agregar archivos bajo el control de Git. 
 
-(2) $ git add archivo1.ext archivo2.ext. 
+(2) $ git add _archivo1.ext archivo2.ext_. 
 (Hacer git status para ver si estan en verde). 
 
-$ git add . (poner punto si se quiere agregar todos los files "rojos" de una vez). 
+$ git add . [enter] (poner punto si se quiere agregar todos los files "rojos" de una vez). 
 
 Nota: git add solo coloca los archivos en el stagging area. 
 ## Para hacer commit primero crear un suario con su correo. 
-$ git config --global user.email "martinrome@gmail.com".  
+$ git config --global user.email _"martinrome@gmail.com"_.  
  
-$ git config --global user.name "martinrome".  
+$ git config --global user.name _"martinrome"_.  
  
-**(3) $ git commit -m "Este es mi primer commit"**.  
+**(3) $ git commit -m "_Este es mi primer commit_"**.  
 Con el commit se han agregado los archivos al Repositorio local.  
 
 ## Para ver el mensaje de commit y el estado despues del commit. 
@@ -38,11 +38,54 @@ $ git reflog.  (para ver los IDs de los commits).
 
 ## Para descartar cambios en un archivo. 
 
-$ git checkout -- nombrearchivo.extension.
+$ git checkout -- _nombrearchivo.extension_.
  
-$ git restore archivo.extension. (usar esta). 
+(5) $ git restore _archivo.extension_. (usar esta). 
 
 $ git status.  (debe salir -nothing to commit). 
+
+## Cuando se modifica un archivo (de texto) y se quiere ver la diferencia con la version que esta ya en el repositorio. 
+
+(6) $ git diff _archivo.extension_. 
+
+
+## Si se borra un archivo se puede recuperar. 
+
+$ git status [enter] (para ver el archivo borrado). 
+
+(7) $ get restore _archivo.extension_ [enter]. 
+
+## Hacer cambios en archivos y guardar en el repositorio como nueva version (o snapshot). 
+
+(8) Hacer los cambios en los archivos, luego:  
+
+$ git status. 
+
+$ git add _archivo.extn_ [enter]. 
+
+$ git commit -m "_cambios en los archivos de codigo_" [enter]. 
+
+## Para ver la ultima version y la anterior. 
+
+(9) $ git log (muestra el ultimo commit y los anteriores con sus mensajes -m de referencia). 
+
+Donde dice (HEAD -> Master) es donde estamos. 
+
+## (10) El archivo .gitignore. 
+
+Crear el archivo dentro del directorio de trabajo y agregar los archivos y carpetas que no se quiere poner bajo el control de git o que no se quiere que forme parte del proyecto. 
+
+$ git status (aparece .gitignore en rojo, hay que agregarlo con add al stagging area)
+
+$ git add .gitignore [enter]. 
+
+$ git commit -m "_se ha agregado un .gitignore_" [enter]. 
+
+## Branch - para crear una version alternativa del programa. 
+
+$ git branch _nombre_new_branch_ (se crea el nuevo branch). 
+
+
 
 
 
