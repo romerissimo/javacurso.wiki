@@ -34,6 +34,18 @@ Con el commit se han agregado los archivos al Repositorio local.
 
 (4) $ git log. 
 
+$ git reflog.  (para ver los IDs de los commits). 
+
+## Para descartar cambios en un archivo. 
+
+$ git checkout -- nombrearchivo.extension.
+ 
+$ git restore archivo.extension. (usar esta). 
+
+$ git status.  (debe salir -nothing to commit). 
+
+
+
 
 
 
