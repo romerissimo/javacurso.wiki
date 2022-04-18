@@ -89,7 +89,7 @@ Crear las carpetas y modicifar los archivos que se requieren, estos cambios no a
 
 $ git checkout _nombre_new_branch_ (cambiamos al ambito del branch). 
 
-$ git add . [enter] (agrega todos los cambios). 
+$ git add . [enter] (agrega todos los cambios alambito del branch en el que estamos ahora, no afectan al master). 
 
 $ git commit -m "cambios del Nuevo Branch" [enter] (los cambios pasan al repositorio local pero pertenecen al nuevo branch, el master no se ha modificado). 
 
