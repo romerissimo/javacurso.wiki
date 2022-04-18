@@ -85,7 +85,17 @@ $ git commit -m "_se ha agregado un .gitignore_" [enter].
 
 $ git branch _nombre_new_branch_ (se crea el nuevo branch). 
 
+Crear las carpetas y modicifar los archivos que se requieren, estos cambios no afectan al master todavia.  
 
+$ git checkout _nombre_new_branch_ (cambiamos al ambito del branch). 
+
+$ git add . [enter] (agrega todos los cambios). 
+
+$ git commit -m "cambios del Nuevo Branch" [enter] (los cambios pasan al repositorio local pero pertenecen al nuevo branch, el master no se ha modificado). 
+
+
+
+ 
 
 
 
