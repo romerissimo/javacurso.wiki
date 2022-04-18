@@ -95,6 +95,9 @@ $ git commit -m "cambios del Nuevo Branch" [enter] (los cambios pasan al reposit
 
 # Usar GitHub  
 
+(... pendiente). 
+
+
 
 
 
