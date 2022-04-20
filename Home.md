@@ -42,7 +42,7 @@ $ git checkout -- _nombrearchivo.extension_
  
 (5) $ git restore _archivo.extension_. (usar esta). 
 
-$ git status.  (debe salir -nothing to commit). 
+$ git status  (debe salir -nothing to commit). 
 
 ## Cuando se modifica un archivo (de texto) y se quiere ver la diferencia con la version que esta ya en el repositorio. 
 
