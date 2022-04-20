@@ -95,7 +95,17 @@ $ git commit -m "cambios del Nuevo Branch" [enter] (los cambios pasan al reposit
 
 # Usar GitHub  
 
-(... pendiente). 
+- Repositorio en la nube. 
+- Click enb New -> nombrar "javacurso". 
+- Public. 
+- click en "Crear repositorio" (boton verde). 
+
+Se crea repositorio en la nube. 
+- Ver el URL en el comando "git remote add origin < URL >. 
+- Copiar todo el comando en el gitbash. 
+
+
+ 
 
 
 
