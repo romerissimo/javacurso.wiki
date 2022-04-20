@@ -95,7 +95,7 @@ $ git commit -m "cambios del Nuevo Branch" [enter] (los cambios pasan al reposit
 
 # Usar GitHub  
 
-- Repositorio en la nube. 
+- (12) Crear Repositorio en la nube. 
 - Click enb New -> nombrar "javacurso". 
 - Public. 
 - click en "Crear repositorio" (boton verde). 
@@ -103,6 +103,24 @@ $ git commit -m "cambios del Nuevo Branch" [enter] (los cambios pasan al reposit
 Se crea repositorio en la nube. 
 - Ver el URL en el comando "git remote add origin < URL >. 
 - Copiar todo el comando en el gitbash. 
+
+(13) $ git remote add origin < URL > [enter] (Para indicar donde se van a guardar los archivos).
+ 
+$ git push -u origin master [enter] (para actualizar el repositorio remoto creado en la nube, hacerlo estando en el branch "master"). 
+
+Luego refrescar la pagina web para ver los archivos subidos.  
+
+# Clonar un proyecto. 
+
+Desde el Git Bash. Ir al directorio donde estaba el proyecto o a cualquier otro donde se quiere bajar el proyecto. 
+  
+Copiar de GitHub el < URL > del repositorio. 
+Boton "Code" -> Boton Copy. 
+
+(14) $ git clone < URL > [enter] (Se vuelve a crear la carpeta donde estaba el codigo y los archivos que se hiso add/commit en su momento). 
+
+Nota: No incliue los archivos del otro Branch alterno.  
+
 
 
  
